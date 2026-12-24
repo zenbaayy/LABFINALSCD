@@ -1,0 +1,58 @@
+Campus Event Registration - Zainab Afzal (SP24-BSE-034)
+
+1) List events  2) Register  3) Cancel  4) Add event (admin)  0) Exit
+Choice: 1
+[1] AI Workshop - 2/2 seats free
+[2] Coding Competition - 30/30 seats free
+
+1) List events  2) Register  3) Cancel  4) Add event (admin)  0) Exit
+Choice: 2
+Event ID: 1
+Student name: Ali
+Registered successfully.
+
+1) List events  2) Register  3) Cancel  4) Add event (admin)  0) Exit
+Choice: 2
+Event ID: 1
+Student name: ali
+Error: Student is already registered.
+
+1) List events  2) Register  3) Cancel  4) Add event (admin)  0) Exit
+Choice: 2
+Event ID: 9
+Student name: Sara
+Error: Invalid event ID.
+
+1) List events  2) Register  3) Cancel  4) Add event (admin)  0) Exit
+Choice: 2
+Event ID: 1
+Student name: Sara
+Registered successfully.
+
+1) List events  2) Register  3) Cancel  4) Add event (admin)  0) Exit
+Choice: 2
+Event ID: 1
+Student name: Hina
+Error: Event is full.
+
+1) List events  2) Register  3) Cancel  4) Add event (admin)  0) Exit
+Choice: 3
+Event ID: 1
+Student name: Ali
+Registration cancelled.
+
+1) List events  2) Register  3) Cancel  4) Add event (admin)  0) Exit
+Choice: 4
+Admin PIN: 1234
+Event name: Tech Talk
+Capacity: 50
+Event added with ID 3.
+
+1) List events  2) Register  3) Cancel  4) Add event (admin)  0) Exit
+Choice: 1
+[1] AI Workshop - 1/2 seats free
+[2] Coding Competition - 30/30 seats free
+[3] Tech Talk - 50/50 seats free
+
+1) List events  2) Register  3) Cancel  4) Add event (admin)  0) Exit
+Choice: 0

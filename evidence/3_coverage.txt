@@ -1,0 +1,36 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+rootdir: /home/claude/p
+plugins: platformdirs-4.13.0, cov-7.1.0
+collecting ... collected 18 items
+
+tests/test_service.py::test_create_and_list PASSED                       [  5%]
+tests/test_service.py::test_successful_registration PASSED               [ 11%]
+tests/test_service.py::test_duplicate_registration PASSED                [ 16%]
+tests/test_service.py::test_invalid_event_id PASSED                      [ 22%]
+tests/test_service.py::test_capacity_limit PASSED                        [ 27%]
+tests/test_service.py::test_cancellation PASSED                          [ 33%]
+tests/test_service.py::test_bad_names[] PASSED                           [ 38%]
+tests/test_service.py::test_bad_names[   ] PASSED                        [ 44%]
+tests/test_service.py::test_bad_names[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx] PASSED [ 50%]
+tests/test_service.py::test_bad_names[a\x00b] PASSED                     [ 55%]
+tests/test_service.py::test_duplicate_ignores_case_and_spaces PASSED     [ 61%]
+tests/test_service.py::test_cancel_frees_seat_in_full_event PASSED       [ 66%]
+tests/test_service.py::test_bad_capacity[0] PASSED                       [ 72%]
+tests/test_service.py::test_bad_capacity[-1] PASSED                      [ 77%]
+tests/test_service.py::test_bad_capacity[10001] PASSED                   [ 83%]
+tests/test_service.py::test_bad_capacity[2.5] PASSED                     [ 88%]
+tests/test_service.py::test_bad_capacity[True] PASSED                    [ 94%]
+tests/test_service.py::test_cancel_unregistered PASSED                   [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+
+Name              Stmts   Miss  Cover   Missing
+-----------------------------------------------
+app/__init__.py       0      0   100%
+app/models.py        18      0   100%
+app/service.py       38      1    97%   15
+-----------------------------------------------
+TOTAL                56      1    98%
+============================== 18 passed in 0.08s ==============================

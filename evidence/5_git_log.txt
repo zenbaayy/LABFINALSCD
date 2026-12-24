@@ -1,0 +1,5 @@
+06664dc test: add boundary tests, CI workflow and README
+657ebde fix: reject registration when event is exactly full
+13b5013 test: add tests (capacity test exposes supplied defect)
+7a7ddb4 feat: add registration service and CLI
+53825b7 feat: add event model and custom exceptions
