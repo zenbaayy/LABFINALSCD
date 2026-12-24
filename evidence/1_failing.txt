@@ -1,0 +1,32 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+rootdir: /home/claude/p
+plugins: platformdirs-4.13.0, cov-7.1.0
+collecting ... collected 10 items
+
+tests/test_service.py::test_create_and_list PASSED                       [ 10%]
+tests/test_service.py::test_successful_registration PASSED               [ 20%]
+tests/test_service.py::test_duplicate_registration PASSED                [ 30%]
+tests/test_service.py::test_invalid_event_id PASSED                      [ 40%]
+tests/test_service.py::test_capacity_limit FAILED                        [ 50%]
+tests/test_service.py::test_cancellation PASSED                          [ 60%]
+tests/test_service.py::test_bad_names[] PASSED                           [ 70%]
+tests/test_service.py::test_bad_names[   ] PASSED                        [ 80%]
+tests/test_service.py::test_bad_names[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx] PASSED [ 90%]
+tests/test_service.py::test_bad_names[a\x00b] PASSED                     [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_capacity_limit ______________________________
+
+service = <app.service.RegistrationService object at 0x7f83477cde50>
+
+    def test_capacity_limit(service):
+        service.register(1, "Ali")
+        service.register(1, "Sara")
+>       with pytest.raises(EventFullError):
+E       Failed: DID NOT RAISE EventFullError
+
+tests/test_service.py:39: Failed
+=========================== short test summary info ============================
+FAILED tests/test_service.py::test_capacity_limit - Failed: DID NOT RAISE Eve...
+========================= 1 failed, 9 passed in 0.05s ==========================

@@ -50,3 +50,28 @@ def test_cancellation(service):
 def test_bad_names(service, name):
     with pytest.raises(ValidationError):
         service.register(1, name)
+
+
+def test_duplicate_ignores_case_and_spaces(service):
+    service.register(1, "Ali Khan")
+    with pytest.raises(DuplicateRegistrationError):
+        service.register(1, "  ali   KHAN ")
+
+
+def test_cancel_frees_seat_in_full_event(service):
+    service.register(1, "Ali")
+    service.register(1, "Sara")
+    service.cancel(1, "Ali")
+    service.register(1, "Hina")
+    assert service.get_event(1).is_full
+
+
+@pytest.mark.parametrize("capacity", [0, -1, 10_001, 2.5, True])
+def test_bad_capacity(service, capacity):
+    with pytest.raises(ValidationError):
+        service.add_event("Seminar", capacity)
+
+
+def test_cancel_unregistered(service):
+    with pytest.raises(RegistrationError):
+        service.cancel(1, "Nobody")
