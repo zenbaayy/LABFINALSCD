@@ -58,7 +58,7 @@ class RegistrationService:
         name = clean_name(student)
         if name.casefold() in event.students:
             raise DuplicateRegistrationError("Student is already registered.")
-        if len(event.students) > event.capacity:
+        if event.is_full:
             raise EventFullError("Event is full.")
         event.students[name.casefold()] = name
 
